@@ -46,3 +46,29 @@ npm run build
 ## Author
 
 idirdev
+
+---
+
+## 🇫🇷 Français
+
+Solutions LeetCode en TypeScript avec sécurité de types complète, approches multiples et analyse de complexité.
+
+### Problèmes résolus
+
+| # | Problème | Difficulté | Catégorie |
+|---|----------|-----------|-----------|
+| 1 | Two Sum | Facile | Tableaux |
+| 3 | Longest Substring Without Repeating Characters | Moyen | Chaînes |
+| 20 | Valid Parentheses | Facile | Chaînes |
+| 21 | Merge Two Sorted Lists | Facile | Listes chaînées |
+| 53 | Maximum Subarray | Moyen | Tableaux |
+| 70 | Climbing Stairs | Facile | Programmation dynamique |
+| 206 | Reverse Linked List | Facile | Listes chaînées |
+| 322 | Coin Change | Moyen | Programmation dynamique |
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run build
+```
